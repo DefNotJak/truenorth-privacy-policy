@@ -14,7 +14,7 @@
 <body>
 
 <h1>Privacy Policy for TrueNorth: Citizenship Test</h1>
-<p><strong>Last updated:</strong> October 18, 2026</p>
+<p><strong>Last updated:</strong> December 15, 2026</p>
 
 <p>TrueNorth: Citizenship Test &mdash; published on the App Store as "Citizenship Test Canada" and on Google Play as "Canadian Citizenship Test" ("the app") &mdash; is developed by an independent developer, not affiliated with or endorsed by the Government of Canada or Immigration, Refugees and Citizenship Canada (IRCC). This policy explains what information the app collects, how it's used, and your choices.</p>
 
@@ -24,7 +24,7 @@
   <li><strong>Practice test usage count.</strong> To enforce the free-tier limit (a small number of free practice tests before a paid pass is required), we store a count of completed tests linked to your account in Firebase Cloud Firestore (also a Google service).</li>
   <li><strong>Study activity linked to your account.</strong> Also stored in Firebase Cloud Firestore, linked to your account: which questions you've marked as a favourite, which flashcards you've reviewed, and your citizenship test date if you choose to set one. This is used only to power those features (showing your favourites list, tracking flashcard progress, and the test-date countdown) and for no other purpose.</li>
   <li><strong>Question reports you submit.</strong> If you flag a question as wrong, confusing, or outdated using the in-app "Report an issue" feature, we store the question ID, your account ID, the reason you selected, and any note you add, so we can review and fix the content. See "Data Retention and Deletion" below for how long this is kept.</li>
-  <li><strong>Quiz results and progress.</strong> Your practice test scores, answers, and category-by-category progress are stored only locally on your device and are not uploaded to us or any server. Uninstalling the app deletes this data.</li>
+  <li><strong>Quiz results and progress.</strong> Your practice test history is stored on your device and, while you are signed in, a copy is also saved to Firebase Cloud Firestore against your account. This is what lets your history, your progress chart and Smart Review follow you when you change phone or move between Android and iPhone. What is saved for each completed test is its score, the date you took it, and your totals per category. Your individual answers are not uploaded. The one exception is the list of question IDs you most recently answered incorrectly, which is saved because it is what Smart Review uses to decide what to show you next.</li>
   <li><strong>Purchase information.</strong> If you buy a paid pass, the purchase is processed entirely by the app store you downloaded the app from: Google Play Billing on Android, or the Apple App Store on iOS. We do not receive or store your payment card details — only a confirmation that a purchase was made.</li>
 </ul>
 
@@ -38,7 +38,7 @@
 <p>We use Firebase (Authentication, Cloud Firestore), provided by Google, to operate the app. Purchases are processed by the app store you downloaded the app from: Google Play Billing (provided by Google) on Android, or the App Store (provided by Apple) on iOS. These providers process data on our behalf under their own privacy and security terms. We do not otherwise share your information with third parties.</p>
 
 <h2>Data Retention and Deletion</h2>
-<p>Your account data is retained until you delete it. You can permanently delete your account and all associated data (your email address, usage records, favourites, and flashcard progress) at any time directly in the app: go to <strong>Settings &rarr; Account &rarr; Delete Account</strong>. This immediately and permanently removes your account from Firebase Authentication and your account document from Firebase Cloud Firestore. This action cannot be undone.</p>
+<p>Your account data is retained until you delete it. You can permanently delete your account and all associated data (your email address, usage records, favourites, flashcard progress, and test history) at any time directly in the app: go to <strong>Settings &rarr; Account &rarr; Delete Account</strong>. This immediately and permanently removes your account from Firebase Authentication and your account document from Firebase Cloud Firestore. This action cannot be undone.</p>
 <p><strong>Exception — question reports.</strong> If you've submitted any question reports (see above), those reports are kept after account deletion so we can still act on unresolved content issues. Once your account is deleted, a report is no longer linked to a live account, but the report itself (question ID, reason, and note) is not automatically erased. If you'd like a specific report removed, email us at the address below and we'll delete it on request.</p>
 <p>If you're unable to access the app, you can request deletion the same way by visiting <a href="delete-account.html">this page</a> or emailing us at the address below.</p>
 
